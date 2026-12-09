@@ -121,3 +121,5 @@ footer b{color:#fff;font-family:'Roboto Condensed';font-size:17px}
 .pillar .logos{margin-top:14px}
 .contact .row img{width:30px;height:30px}
 .contact .row a{color:var(--blue)}
+.tabs{flex-wrap:wrap}.tabs button{font-family:'Roboto Condensed';padding:6px 16px;border-radius:30px;border:1px solid var(--line);font-size:14px;color:#555;background:#fff;cursor:pointer}
+.tabs button:hover{border-color:var(--teal);color:var(--teal)}.tabs button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
