@@ -1,0 +1,26 @@
+# Pr. Zakaria MIGHOUAR
+
+> Enseignant-chercheur et formateur en génie industriel, intelligence artificielle appliquée, Industrie 4.0, Problem Solving et Power BI. Maître de conférences à l'ENSET Mohammedia (Université Hassan II de Casablanca, Maroc). Agrégé en sciences industrielles de l'ingénieur (major de promotion 2018), docteur en génie mécanique et industriel, ingénieur d'État en génie industriel.
+
+Zakaria Mighouar conçoit et anime des formations pratiques, destinées aux écoles d'ingénieurs comme aux professionnels de l'industrie. Chaque notion est appliquée à des cas industriels réels (maintenance, agroalimentaire, automobile, logistique). Langues de formation : français et anglais.
+
+## Formations
+
+- [Intelligence artificielle appliquée](https://zakaria-mighouar.github.io/cours-ia.html): apprentissage automatique, réseaux de neurones, vision industrielle et démarche CRISP-DM, avec Python, KNIME, Jupyter et scikit-learn.
+- [Industrie 4.0 et ERP](https://zakaria-mighouar.github.io/cours-industrie40.html): ERP Odoo, automates CODESYS, Node-RED, MQTT, OPC UA, SQLite et usine connectée.
+- [Problem Solving et Lean](https://zakaria-mighouar.github.io/cours-problem-solving.html): résolution de problèmes industriels, A3, 8D, DMAIC, 5S, Gemba, outils Excel.
+- [Power BI](https://zakaria-mighouar.github.io/cours-powerbi.html): préparation et modélisation des données, DAX, tableaux de bord et partage.
+- [Vue d'ensemble des cours](https://zakaria-mighouar.github.io/enseignement.html)
+
+## Recherche
+
+- [Recherche et publications](https://zakaria-mighouar.github.io/recherche.html): intégrité des pipelines (éléments finis, fatigue), IA pour l'intégrité des structures, vision industrielle et robotique. 14 articles dans des revues indexées, 18 communications internationales.
+
+## Profil
+
+- [Accueil](https://zakaria-mighouar.github.io/index.html)
+- [Activités et parcours](https://zakaria-mighouar.github.io/activites.html)
+- [Contact](https://zakaria-mighouar.github.io/contact.html)
+- ORCID: https://orcid.org/0000-0002-0716-8231
+- Scopus: https://www.scopus.com/authid/detail.uri?authorId=57200120742
+- LinkedIn: https://www.linkedin.com/in/mighouar-zakaria-0695154a
