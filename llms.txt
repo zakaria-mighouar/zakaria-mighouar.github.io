@@ -33,4 +33,4 @@ Zakaria Mighouar conçoit et anime des formations pratiques, destinées aux éco
 - [Contact](https://zakaria-mighouar.github.io/contact.html)
 - ORCID: https://orcid.org/0000-0002-0716-8231
 - Scopus: https://www.scopus.com/authid/detail.uri?authorId=57200120742
-- LinkedIn: https://www.linkedin.com/in/mighouar-zakaria-0695154a
+- LinkedIn: https://www.linkedin.com/in/mighouar-zakaria

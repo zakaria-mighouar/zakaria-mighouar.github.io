@@ -132,3 +132,4 @@ a.btn{text-decoration:none}
 .dlbox{display:flex;flex-wrap:wrap;gap:14px}.btn.dl{display:inline-flex;align-items:center;gap:9px}.btn.dl small{font-weight:400;opacity:.8}
 .dli{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .muted a{color:var(--teal);text-decoration:underline}
+footer a{color:#cfe0e0;text-decoration:none;border-bottom:1px solid rgba(207,224,224,.4)}footer a:hover{color:#fff}
