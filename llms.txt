@@ -12,6 +12,16 @@ Zakaria Mighouar conçoit et anime des formations pratiques, destinées aux éco
 - [Power BI](https://zakaria-mighouar.github.io/cours-powerbi.html): préparation et modélisation des données, DAX, tableaux de bord et partage.
 - [Vue d'ensemble des cours](https://zakaria-mighouar.github.io/enseignement.html)
 
+## Outils Excel gratuits (Lean et Problem Solving)
+
+- [Tous les outils](https://zakaria-mighouar.github.io/ressources.html)
+- [Pareto automatique, avec stratification](https://zakaria-mighouar.github.io/outil-pareto.html)
+- [Histogramme automatique](https://zakaria-mighouar.github.io/outil-histogramme.html)
+- [Kit feuilles de relevé : par type de défaut et localisation](https://zakaria-mighouar.github.io/outil-feuille-de-releve.html)
+- [Diagramme spaghetti : comptage et calcul des distances](https://zakaria-mighouar.github.io/outil-plan-spaghetti.html)
+- [Feuille d'observation des temps](https://zakaria-mighouar.github.io/outil-feuille-observation-des-temps.html)
+- [Feuille d'observation terrain (gemba)](https://zakaria-mighouar.github.io/outil-feuille-observation-gemba.html)
+
 ## Recherche
 
 - [Recherche et publications](https://zakaria-mighouar.github.io/recherche.html): intégrité des pipelines (éléments finis, fatigue), IA pour l'intégrité des structures, vision industrielle et robotique. 14 articles dans des revues indexées, 18 communications internationales.
