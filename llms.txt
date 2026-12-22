@@ -15,6 +15,8 @@ Zakaria Mighouar conçoit et anime des formations pratiques, destinées aux éco
 ## Outils Excel gratuits (Lean et Problem Solving)
 
 - [Tous les outils](https://zakaria-mighouar.github.io/ressources.html)
+- [SIPOC et charte de projet](https://zakaria-mighouar.github.io/outil-sipoc-charte.html)
+- [QQOQCP et analyse Est / N'est pas](https://zakaria-mighouar.github.io/outil-qqoqcp.html)
 - [Pareto automatique, avec stratification](https://zakaria-mighouar.github.io/outil-pareto.html)
 - [Histogramme automatique](https://zakaria-mighouar.github.io/outil-histogramme.html)
 - [Kit feuilles de relevé : par type de défaut et localisation](https://zakaria-mighouar.github.io/outil-feuille-de-releve.html)
